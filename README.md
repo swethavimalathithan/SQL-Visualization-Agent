@@ -1,10 +1,10 @@
-# EduBuddy - Multi-Agent SQL Chat System
+# Data Agent - Multi-Agent SQL Chat System
 
 A production-quality, multi-agent backend system that allows users to chat with any SQL database using natural language.
 
 ## Architecture Overview
 
-EduBuddy uses a **deterministic orchestrated multi-agent architecture** where each agent has a specific responsibility and explicit input/output contracts.
+Data Agent uses a **deterministic orchestrated multi-agent architecture** where each agent has a specific responsibility and explicit input/output contracts.
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
@@ -73,7 +73,7 @@ EduBuddy uses a **deterministic orchestrated multi-agent architecture** where ea
 ## Project Structure
 
 ```
-EduBuddy/
+data-agent/
 ├── backend/
 │   ├── app/
 │   │   ├── agents/           # All agent implementations

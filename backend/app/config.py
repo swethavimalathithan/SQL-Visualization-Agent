@@ -19,7 +19,7 @@ class Settings(BaseSettings):
     )
 
     # Application
-    app_name: str = "EduBuddy"
+    app_name: str = "Data Agent"
     app_env: str = "development"
     debug: bool = False
 
@@ -28,7 +28,7 @@ class Settings(BaseSettings):
     port: int = 8000
 
     # Database (for user storage)
-    database_url: str = "sqlite+aiosqlite:///./edubuddy.db"
+    database_url: str = "sqlite+aiosqlite:///./data_agent.db"
 
     # JWT
     jwt_secret_key: SecretStr = Field(
